@@ -1,4 +1,12 @@
-# GitContext
+# GitContext — Codebase Intelligence & Developer Copilot
+
+> Ask questions about any unfamiliar repository and get answers with cited
+> evidence from the code itself — local-first, no code leaves your machine.
+
+- 🔍 Indexes source code, docs, Git history, PR discussions and incident reports
+- 📎 Cited answers — every claim links back to repository evidence
+- 🧠 BM25 + optional semantic retrieval (Qdrant), optional LLM synthesis
+- 🌐 CLI and local web UI; paste a public GitHub URL or point it at a local folder
 
 GitContext is a local-first RAG developer copilot for exploring unfamiliar
 repositories. It indexes source code, project documentation, Git commit history,
